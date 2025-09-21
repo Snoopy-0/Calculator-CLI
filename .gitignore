@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+env/
+venv/
+
+# Editors
+.vscode/
+.idea/
